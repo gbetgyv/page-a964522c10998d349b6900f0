@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "50b150d9886318199479ad56",
+  "owner": "gbetgyv",
+  "repo": "page-a964522c10998d349b6900f0",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a964522c10998d349b6900f0",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "9214a4865258efad5bc5ede662afe97fa7ab39b136615f600d0f9bd056e96b5f",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云提供优质VPN加速服务，支持多种套餐，助力全球网络畅通。",
+          "AI_DESCRIPTION": "大哥云提供优质VPN加速服务，支持多种套餐，助力全球网络畅通。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    <style>\n        body {\n            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            margin: 0;\n            padding: 0;\n            background: #f5f5dc;\n            color: #2c3e50;\n            line-height: 1.6;\n        }\n        .container {\n            max-width: 800px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        header {\n            background: white;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n            position: sticky;\n            top: 0;\n            z-index: 10;\n        }\n        nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1rem 0;\n        }\n        .logo {\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: #006400;\n        }\n        main {\n            padding: 20px 0;\n        }\n        h1 {\n            font-size: 2.8rem;\n            text-align: center;\n            color: #006400;\n            margin-bottom: 1rem;\n        }\n        .intro, .section {\n            background: white;\n            padding: 2rem;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,100,50,0.1);\n            margin-bottom: 2rem;\n        }\n        h2 {\n            color: #006400;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n        .faq {\n            background: white;\n            padding: 2rem;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.05);\n        }\n        details {\n            margin-bottom: 1rem;\n            border: 1px solid #ddd;\n            border-radius: 8px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 1rem 1.5rem;\n            background: linear-gradient(to right, #f0f8f0, #e6f3e6);\n            cursor: pointer;\n            font-size: 1.1rem;\n            font-weight: bold;\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        .clients {\n            display: flex;\n            gap: 1rem;\n            flex-wrap: wrap;\n            justify-content: center;\n        }\n        .client-card {\n            background: #f8f4eb;\n            padding: 1rem 1.5rem;\n            border-radius: 8px;\n            text-align: center;\n            flex: 1 1 120px;\n        }\n        @media (max-width: 600px) {\n            h1 {\n                font-size: 2rem;\n            }\n            .intro, .section, .faq {\n                padding: 1.5rem;\n            }\n        }\n    </style>\n\n\n    <header>\n        <nav class=\"container\">\n            <div class=\"logo\">大哥云</div>\n            <div>\n                <a href=\"#plans\">套餐</a>\n                <a href=\"#faq\">FAQ</a>\n                <a href=\"#clients\">合作伙伴</a>\n            </div>\n        </nav>\n    </header>\n    <main class=\"container\">\n        <h1>大哥云</h1>\n        <section class=\"intro\">\n            <h2>品牌简介</h2>\n            <p>大哥云是一款专注于提供稳定高效的VPN加速服务的品牌。通过先进的网络优化技术，帮助用户实现全球畅通的网络体验。</p>\n        </section>\n        <section class=\"section\" id=\"plans\">\n            {{PLANS_HTML}}\n        </section>\n        <section class=\"section\">\n            <h2>使用场景</h2>\n            <p>大哥云适用于个人用户日常上网加速、企业远程办公、视频平台流媒体解锁以及在线游戏优化等场景。</p>\n        </section>\n        <section class=\"section\">\n            <h2>操作说明</h2>\n            <p>大哥云的操作流程简单快捷：选择套餐后，按照注册流程完成支付，即可立即使用加速服务。</p>\n        </section>\n        <section class=\"faq\" id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>大哥云如何加速网络？</summary>\n                <p>大哥云通过智能路由选择和节点优化，显著提升您的网络速度和稳定性。</p>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <p>服务支持多台设备同时在线。</p>\n            </details>\n            <details>\n                <summary>能否解锁流媒体？</summary>\n                <p>是的，我们的套餐支持流媒体解锁服务。</p>\n            </details>\n            <details>\n                <summary>客服支持如何？</summary>\n                <p>我们提供多种服务等级，包括优先响应和专属支持。</p>\n            </details>\n            <details>\n                <summary>如何订阅和续费？</summary>\n                <p>支持月付和年付选项，年付有更高优惠。</p>\n            </details>\n        </section>\n        <section class=\"section\" id=\"clients\">\n            <h2>合作伙伴</h2>\n            <div class=\"clients\">\n                {{CLIENTS_HTML}}\n            </div>\n        </section>\n    </main>\n\n",
+          "hash": "c56994f0db9a02338aa42164b1478f059afc993fd68c6b54f69796fdbaa3f3d4",
+          "seo": {
+            "title": "大哥云 | 高速VPN加速器 | 机场订阅与客户端下载",
+            "keywords": "大哥云, VPN加速器, 机场订阅, 客户端下载, VPN服务",
+            "description": "大哥云提供优质VPN加速服务，支持多种套餐，助力全球网络畅通。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "leiiwkw.cn",
+    "host": "m.leiiwkw.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "leiiwkw.cn",
+      "url": "https://leiiwkw.cn/",
+      "label": "厘米云(CmCloud)",
+      "apex": "leiiwkw.cn",
+      "kind": null,
+      "identity": "c7emb7unx/page-a19e1c6374aee33c7665ec0b"
+    },
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "53003d469dd16fb53fd4c8952af569bc07fb8b113fded8e15c3fdb28289f5446",
+    "sitemap.xml": "fc16ccaa566d80de995c15bbe038328957cd99b5ff6050a8d7aa54b8ff731b39",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3035dd12dfc6d7692629967695aa0cb1df4d26a4add7437c0834b189728f510f",
+    "robots.txt": "9e16d040a3cfc641b215f1124b3db56ea2cc0cb86948b31030ce5c27a613184e",
+    "aea22697352106f746cca0865a9c93fd.txt": "a0ef24e1461c122fc8514a68442aaf36c77c6cdffac59b643babe123582419c8"
+  },
+  "revision": "bbc8c8f5bc1d72230f337b2c53f275b7b44d4a919b94e26b94d7584d086ec554"
+}
